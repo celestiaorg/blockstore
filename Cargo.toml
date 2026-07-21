@@ -22,7 +22,7 @@ multihash = "0.19"
 thiserror = "2"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-redb = { version = "2", optional = true }
+redb = { version = "4", optional = true }
 # Upgrading this dependency invalidates existing persistent dbs.
 # Those can be restored by migrating between versions:
 # https://docs.rs/sled/latest/sled/struct.Db.html#examples-1

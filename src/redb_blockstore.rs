@@ -3,8 +3,8 @@ use std::sync::Arc;
 
 use cid::CidGeneric;
 use redb::{
-    CommitError, Database, ReadTransaction, ReadableTable, StorageError, TableDefinition,
-    TableError, TransactionError, WriteTransaction,
+    CommitError, Database, ReadTransaction, ReadableDatabase, ReadableTable, StorageError,
+    TableDefinition, TableError, TransactionError, WriteTransaction,
 };
 use tokio::task::spawn_blocking;
 
