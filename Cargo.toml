@@ -15,10 +15,10 @@ keywords = ["bitswap", "blockstore", "ipld", "cid"]
 categories = ["asynchronous", "data-structures"]
 
 [dependencies]
-cid = "0.11"
+cid = "0.11.3"
 dashmap = "6"
 lru = { version = "0.16", default-features = false, optional = true }
-multihash = "0.19"
+multihash = "0.19.5"
 thiserror = "2"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
