@@ -1,5 +1,15 @@
 # Blockstore
 
+> [!IMPORTANT]
+> **This repository has moved to [celestiaorg/lumina](https://github.com/celestiaorg/lumina) and is archived.**
+>
+> - New location: <https://github.com/celestiaorg/lumina/tree/main/blockstore>
+> - Open issues and pull requests in <https://github.com/celestiaorg/lumina>, not here.
+> - The crate is still published as [`blockstore`](https://crates.io/crates/blockstore) on crates.io; no dependency changes are needed.
+> - The full git history was kept in the move ([celestiaorg/lumina#1203](https://github.com/celestiaorg/lumina/pull/1203)).
+>
+> The rest of this README describes the last version developed in this repository and is no longer updated.
+
 An IPLD blockstore capable of holding arbitrary data indexed by CID.
 
 ```rust
